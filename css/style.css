@@ -1,0 +1,308 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@100;400;700&display=swap');
+
+body {
+  font-family: 'Raleway', sans-serif;
+  background: linear-gradient(to bottom, #2b79d6, #4facfe);
+  color: white;
+}
+
+.container {
+  max-width: 400px;
+  min-width: 400px;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 50px;
+}
+
+.form-rounded {
+  border-radius: 2em;
+}
+
+.back-card {
+  border-radius: 20px !important;
+  background: linear-gradient(to bottom, #4facfe, #2b79d6);
+  color: white;
+}
+
+.city-name {
+  position: absolute;
+  width: 100%;
+}
+
+.city-name p {
+  font-size: 16pt;
+  font-weight: 400;
+}
+
+.city-name span {
+  font-weight: 400;
+  font-size: 36pt;
+  font-family: 'Times New Roman', Times, serif;
+  position: relative;
+  top: -60px;
+}
+
+.temp span {
+  font-weight: 100;
+  font-size: 5em;
+  letter-spacing: -5px;
+  white-space: nowrap;
+}
+.card-mid {
+  line-height: 0.5;
+}
+
+.condition {
+  line-height: 1em;
+  font-weight: 700;
+  font-size: 1em;
+  text-transform: capitalize;
+}
+.high::before {
+  content: '';
+  background: url('../img/up.svg') no-repeat;
+  width: 10px;
+  height: 15px;
+  display: inline-block;
+  position: relative;
+  top: 3px;
+}
+
+.low::before {
+  content: '';
+  background: url('../img/down.svg') no-repeat;
+  width: 10px;
+  height: 15px;
+  display: inline-block;
+  position: relative;
+  top: 3px;
+}
+.icon-container {
+  border-radius: 100%;
+  width: 100px;
+  height: 100px;
+  background: #202020;
+}
+.icon-container img {
+  margin: auto;
+}
+
+.card-bottom {
+  line-height: 0.5;
+}
+.card-bottom span {
+  font-size: 10px;
+}
+.card-bottom p {
+  font-size: 20px;
+  font-weight: 100;
+  letter-spacing: -2px;
+}
+
+.forecast {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.back-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-body {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.city-name p {
+    color: #fd7edd;
+    font-weight: bold; 
+}
+
+
+.forecast-card {
+    border-radius: 20px;
+    overflow: hidden;
+    padding: 15px;
+}
+
+.forecast-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10px;
+    border-bottom: 1px solid #fa3cde;
+}
+
+
+.forecast-item:last-child {
+    border-bottom: none;
+}
+
+.forecast-modern {
+    border-radius: 40px;
+}
+
+.days-scroll {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.mini-day {
+    min-width: 100%;
+    background: rgba(255,255,255,0.15);
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mini-day img {
+    width: 50px;
+}
+
+.day-name {
+    font-weight: bold;
+    color: black;
+}
+
+.temp {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.mini-day {
+    min-width: 110px;
+    background: white;
+    border-radius: 18px;
+    padding: 15px;
+    text-align: center;
+    flex: 0 0 auto;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+
+.mini-day:hover {
+    transform: translateY(-5px);
+}
+
+
+.day-name {
+    font-weight: bold;
+    margin-top: 5px;
+    color: #555;
+    font-size: 13px;
+}
+
+/* temperatura */
+.temp {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+/* máximo mínimo */
+.mini-day small {
+    color: #888;
+}
+
+.mini-day {
+    min-width: 120px;
+    background: white;
+    border-radius: 18px;
+    padding: 15px;
+    text-align: center;
+    flex: 0 0 auto;
+
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+
+
+
+.extra-info {
+    margin-top: 8px;
+    font-size: 13px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    color: #090909;
+}
+
+
+
+/* default */
+.default-weather {
+    background: white;
+}
+
+ .label {
+    display: block; 
+    font-size: 9px;    
+    color: #050000;         
+    margin-top: 2px;
+}
+
+
+
+.extra-info div {
+    border-top: 1px solid #1426eb;
+    padding-top: 5px;
+}
+
+
+.city-name p,
+.condition,
+.card-bottom span,
+.card-bottom p {
+  color: rgb(11, 0, 0);
+}
+
+
+.icon-container {
+  background: transparent;
+  width: 120px;
+  height: 120px;
+}
+
+.day-name {
+    color: rgb;
+    font-weight: bold;
+}
+
+.temp {
+    color: rgb(15, 0, 0);
+    font-size: 18px;
+}
+
+.minmax {
+    color: rgba(5, 0, 0, 0.945);
+    font-size: 12px;
+}
+
+.mini-day:hover {
+    background: rgba(59, 196, 245, 0.941);
+    font-size : 19px;
+}
+ 
+.forecast-modern {
+    background: rgb(255, 255, 255);
+    color: rgb(11, 0, 6); 
+    font-size: 23px;
+}
+
+.titulo-dias {
+    color: rgb(32, 21, 236); /* o el color que quieras */
+    font-weight: bold;
+}
